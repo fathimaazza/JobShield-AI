@@ -1,14 +1,14 @@
 
 
-\# 🛡️ JobShield AI – Intelligent Fake Job Detection System
+# 🛡️ JobShield AI – Intelligent Fake Job Detection System
 
 
 
-\### Detect Fake Jobs. Protect Your Future.
+### Detect Fake Jobs. Protect Your Future.
 
 
 
-\## 📌 Project Overview
+## 📌 Project Overview
 
 
 
@@ -28,77 +28,77 @@ The system evaluates three Machine Learning algorithms using a dataset of 17,880
 
 
 
-\## 🎯 Project Objectives
+## 🎯 Project Objectives
 
 
 
-\- Identify potentially fraudulent job postings.
+- Identify potentially fraudulent job postings.
 
-\- Promote safer online job searching.
+- Promote safer online job searching.
 
-\- Apply Machine Learning and NLP to real-world problems.
+- Apply Machine Learning and NLP to real-world problems.
 
-\- Compare and evaluate multiple classification algorithms.
+- Compare and evaluate multiple classification algorithms.
 
-\- Develop an intelligent and user-friendly web application.
+- Develop an intelligent and user-friendly web application.
 
-\- Improve awareness of online recruitment fraud.
-
-
-
-\## ✨ Key Features
+- Improve awareness of online recruitment fraud.
 
 
 
-\- AI-powered fake job detection
-
-\- Real-time fraud risk prediction
-
-\- Professional dark-themed web interface
-
-\- NLP-based text analysis
-
-\- Interactive model analytics dashboard
-
-\- Machine Learning performance comparison
-
-\- Confusion matrix visualization
-
-\- Interactive job verification checklist
-
-\- Cybercrime reporting and safety guidance
+## ✨ Key Features
 
 
 
-\## 🛠️ Technologies Used
+- AI-powered fake job detection
+
+- Real-time fraud risk prediction
+
+- Professional dark-themed web interface
+
+- NLP-based text analysis
+
+- Interactive model analytics dashboard
+
+- Machine Learning performance comparison
+
+- Confusion matrix visualization
+
+- Interactive job verification checklist
+
+- Cybercrime reporting and safety guidance
 
 
 
-\- Python
-
-\- Machine Learning
-
-\- Natural Language Processing (NLP)
-
-\- Scikit-learn
-
-\- Pandas
-
-\- NumPy
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Streamlit
-
-\- Google Colab
-
-\- Joblib
+## 🛠️ Technologies Used
 
 
 
-\## 📁 Dataset
+- Python
+
+- Machine Learning
+
+- Natural Language Processing (NLP)
+
+- Scikit-learn
+
+- Pandas
+
+- NumPy
+
+- Matplotlib
+
+- Seaborn
+
+- Streamlit
+
+- Google Colab
+
+- Joblib
+
+
+
+## 📁 Dataset
 
 
 
@@ -126,33 +126,33 @@ https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction
 
 
 
-\## 🤖 Machine Learning Methodology
+## 🤖 Machine Learning Methodology
 
 
 
-1\. Dataset collection
+1. Dataset collection
 
-2\. Data cleaning and preprocessing
+2. Data cleaning and preprocessing
 
-3\. Exploratory data analysis
+3. Exploratory data analysis
 
-4\. TF-IDF feature extraction
+4. Training and testing split
 
-5\. Training and testing split
+5. TF-IDF feature extraction
 
-6\. Machine Learning model training
+6. Machine Learning model training
 
-7\. Performance evaluation
+7. Performance evaluation
 
-8\. Model selection
+8. Model selection
 
-9\. Web application development
+9. Web application development
 
-10\. Model integration and testing
+10. Model integration and testing
 
 
 
-\## 📊 Model Performance
+## 📊 Model Performance
 
 
 
@@ -168,7 +168,7 @@ https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction
 
 
 
-\### 🏆 Selected Model: Support Vector Machine
+### 🏆 Selected Model: Support Vector Machine
 
 
 
@@ -176,15 +176,15 @@ SVM was selected because it achieved the highest F1 score among the three evalua
 
 
 
-\## 📈 Model Evaluation
+## 📈 Model Evaluation
 
 
 
-!\[Model Analytics](JobShield\_Model\_Analytics.png)
+!\[Model Analytics](JobShield_Model_Analytics.png)
 
 
 
-\## ⚙️ System Workflow
+## ⚙️ System Workflow
 
 
 
@@ -204,17 +204,17 @@ The application provides two possible prediction results:
 
 
 
-\- Likely Genuine Job – Low Risk
+- Likely Genuine Job – Low Risk
 
-\- Potentially Fake Job – High Risk
-
-
-
-\## 💻 Application Modules
+- Potentially Fake Job – High Risk
 
 
 
-\### 🏠 Home
+## 💻 Application Modules
+
+
+
+### 🏠 Home
 
 
 
@@ -222,7 +222,7 @@ Allows users to enter job posting details and receive an AI-based fraud risk pre
 
 
 
-\### 📊 Model Analytics
+### 📊 Model Analytics
 
 
 
@@ -230,7 +230,7 @@ Displays model accuracy, precision, recall, F1 score, performance comparison cha
 
 
 
-\### 🔒 Safety Tips
+### 🔒 Safety Tips
 
 
 
@@ -238,7 +238,7 @@ Provides recruitment fraud warning signs, safety recommendations, an interactive
 
 
 
-\### ℹ️ About
+### ℹ️ About
 
 
 
@@ -246,7 +246,7 @@ Provides information about the project, its purpose and the technologies used.
 
 
 
-\## 🚀 Installation and Execution
+## 🚀 Installation and Execution
 
 
 
@@ -274,43 +274,43 @@ Open the application in your browser:
 
 
 
-\## 📂 Project Structure
+## 📂 Project Structure
 
 
 
-\- app.py – Streamlit web application
+- app.py – Streamlit web application
 
-\- JobShield\_AI.ipynb – Machine Learning training notebook
+- JobShield_AI.ipynb – Machine Learning training notebook
 
-\- jobshield\_model.pkl – Trained SVM model
+- jobshield_model.pkl – Trained SVM model
 
-\- jobshield\_vectorizer.pkl – TF-IDF vectorizer
+- jobshield_vectorizer.pkl – TF-IDF vectorizer
 
-\- model\_performance.csv – Model evaluation results
+- model_performance.csv – Model evaluation results
 
-\- JobShield\_Model\_Analytics.png – Evaluation visualizations
+- JobShield_Model_Analytics.png – Evaluation visualizations
 
-\- requirements.txt – Project dependencies
+- requirements.txt – Project dependencies
 
-\- README.md – Project documentation
+- README.md – Project documentation
 
-\- .streamlit/config.toml – Website theme configuration
+- .streamlit/config.toml – Website theme configuration
 
 
 
-\## 📚 Model Training
+## 📚 Model Training
 
 
 
 Download the dataset from Kaggle and upload
 
-fake\_job\_postings.csv to Google Colab before
+fake_job_postings.csv to Google Colab before
 
 executing the training notebook.
 
 
 
-\## 🌍 Real-World Impact
+## 🌍 Real-World Impact
 
 
 
@@ -322,63 +322,63 @@ The application aims to empower job seekers to recognize suspicious employment o
 
 
 
-\## ⚠️ Limitations
+## ⚠️ Limitations
 
 
 
-\- Predictions are risk assessments, not guarantees of job authenticity.
+- Predictions are risk assessments, not guarantees of job authenticity.
 
-\- The dataset contains significantly fewer fake jobs than genuine jobs.
+- The dataset contains significantly fewer fake jobs than genuine jobs.
 
-\- The test dataset was also used for model selection.
+- The test dataset was also used for model selection.
 
-\- The model may not identify every fraudulent job posting.
+- The model may not identify every fraudulent job posting.
 
-\- The company name field is not used in prediction.
+- The company name field is not used in prediction.
 
-\- Training uses additional text fields, so users should include complete job details in the description.
+- Training uses additional text fields, so users should include complete job details in the description.
 
-\- Independent employer verification is recommended.
-
-
-
-\## 🔮 Future Enhancements
+- Independent employer verification is recommended.
 
 
 
-\- Automatic company verification
-
-\- Multilingual job posting analysis
-
-\- Job posting URL analysis
-
-\- Larger and more diverse training datasets
-
-\- Improved fraud detection performance
-
-\- Online cloud deployment
-
-\- Integration with recruitment platforms
+## 🔮 Future Enhancements
 
 
 
-\## 🎓 Academic Project
+- Automatic company verification
+
+- Multilingual job posting analysis
+
+- Job posting URL analysis
+
+- Larger and more diverse training datasets
+
+- Improved fraud detection performance
+
+- Online cloud deployment
+
+- Integration with recruitment platforms
 
 
 
-\*\*Project Title:\*\* JobShield AI – Intelligent Fake Job Detection System
+## 🎓 Academic Project
 
 
 
-\*\*Project Type:\*\* Machine Learning Final Project
+**Project Title:** JobShield AI – Intelligent Fake Job Detection System
 
 
 
-\*\*Domain:\*\* Artificial Intelligence, Machine Learning, NLP and Cybersecurity
+**Project Type:** Machine Learning Final Project
 
 
 
-\## 📝 Conclusion
+**Domain:** Artificial Intelligence, Machine Learning, NLP and Cybersecurity
+
+
+
+## 📝 Conclusion
 
 
 
@@ -390,15 +390,15 @@ The project demonstrates the complete Machine Learning workflow, from data prepr
 
 
 
-\---
+---
 
 
 
-\### 🛡️ JobShield AI
+### 🛡️ JobShield AI
 
 
 
-\*\*Smarter Job Search. Safer Future.\*\*
+**Smarter Job Search. Safer Future.**
 
 
 
